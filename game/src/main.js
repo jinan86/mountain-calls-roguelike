@@ -64,6 +64,11 @@ function runGame(seedValue) {
       startGame();
       return;
     }
+    // After a run ends, Enter starts a fresh run on a new seed — no need to reach for R.
+    if (action.type === 'confirm' && (screen === SCREEN_OVER || screen === SCREEN_WIN)) {
+      restart(false);
+      return;
+    }
     if (action.type === 'restart' && screen !== SCREEN_TITLE) {
       restart(true);
       return;
