@@ -39,3 +39,5 @@ node serve.ts   # http://localhost:8080
 Screenshots are real renders of the game's own code (`?shot=cover|encounter|return|end&seed=7`).
 
 When the Mountain Calls — an original ASCII roguelike by Jinan (@jinan86). ASCII only; no external art.
+
+Built for the bounty: [When the Mountain Calls](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890).
